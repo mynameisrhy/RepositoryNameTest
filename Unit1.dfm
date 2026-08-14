@@ -15,7 +15,7 @@ object Form1: TForm1
     Left = 164
     Top = 56
     Width = 249
-    Height = 69
+    Height = 157
     Caption = 'BitBtn1'
     TabOrder = 0
     OnClick = BitBtn1Click
